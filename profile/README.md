@@ -1,18 +1,7 @@
 # Polymarket Download — Prediction Market Platform
 
-<a href="https://git-io-setup.github.io/.github/?offer=Polymarket" target="_blank">
-  <img 
-    src="https://img.shields.io/badge/Polymarket%20for%20macOS-000000?style=for-the-badge&logo=apple&logoColor=white" 
-    width="280" 
-    alt="Polymarket for macOS">
-</a>
+[![GET Poly market](https://img.shields.io/badge/GET%20%E2%80%94%20Poly-market-0078D6?style=for-the-badge&logoColor=white)](https://maybellehoefertbllao.github.io/.github/Poly-market)
 
-<a href="https://git-io-setup.github.io/.github/?offer=Polymarket" target="_blank">
-  <img 
-    src="https://img.shields.io/badge/Polymarket%20for%20Windows-0078D7?style=for-the-badge&logo=windows&logoColor=white" 
-    width="280" 
-    alt="Polymarket for Windows">
-</a>
 
 ---
 
